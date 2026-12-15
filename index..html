@@ -1,0 +1,1192 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon Valley International School | Excellence in Education</title>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome for Crisp Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            900: '#0F172A',
+                            800: '#1E293B',
+                            700: '#334155',
+                        },
+                        brand: {
+                            primary: '#1D4ED8',   // Royal Academic Blue
+                            secondary: '#0EA5E9', // Sky Accent
+                            gold: '#F59E0B',      // Prestigious Gold
+                            light: '#F8FAFC',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- ==================== TOP ANNOUNCEMENT BAR ==================== -->
+    <div class="bg-navy-900 text-white text-xs sm:text-sm py-2 px-4 border-b border-slate-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center space-x-2">
+                <span class="bg-amber-500 text-navy-900 font-bold px-2 py-0.5 rounded-full text-[11px] uppercase tracking-wider">Admissions Open</span>
+                <span class="text-slate-200 truncate">Academic Session 2027–28 Applications Now Live for Grades 1–12!</span>
+            </div>
+            <div class="hidden md:flex items-center space-x-5 text-slate-300">
+                <a href="tel:+918482245890" class="hover:text-white transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-phone text-amber-400 text-xs"></i> +91 (8482) 245-890
+                </a>
+                <a href="mailto:admissions@horizonvalley.edu.in" class="hover:text-white transition flex items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-amber-400 text-xs"></i> admissions@horizonvalley.edu.in
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== STICKY HEADER & NAVIGATION ==================== -->
+    <header id="main-header" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-shadow duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- School Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-blue-700 to-indigo-900 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
+                        <i class="fa-solid fa-graduation-cap text-xl text-amber-400"></i>
+                    </div>
+                    <div>
+                        <span class="font-display font-extrabold text-lg sm:text-xl text-navy-900 tracking-tight block leading-none">HORIZON VALLEY</span>
+                        <span class="text-[11px] font-semibold tracking-widest text-blue-700 uppercase block mt-1">International School</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center space-x-1" id="desktop-nav">
+                    <a href="#home" data-nav="home" class="nav-link px-4 py-2 rounded-lg text-sm font-semibold text-blue-700 bg-blue-50 transition-colors">Home</a>
+                    <a href="#about" data-nav="about" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-blue-700 hover:bg-slate-50 transition-colors">About Us</a>
+                    <a href="#academics" data-nav="academics" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-blue-700 hover:bg-slate-50 transition-colors">Academics</a>
+                    <a href="#admissions" data-nav="admissions" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-blue-700 hover:bg-slate-50 transition-colors">Admissions</a>
+                    <a href="#contact" data-nav="contact" class="nav-link px-4 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-blue-700 hover:bg-slate-50 transition-colors">Contact</a>
+                </nav>
+
+                <!-- Header CTA & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#admissions" class="hidden sm:inline-flex items-center gap-2 bg-blue-700 hover:bg-blue-800 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-sm hover:shadow transition-all">
+                        <span>Apply Now</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-6 shadow-xl">
+            <div class="flex flex-col space-y-1.5">
+                <a href="#home" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-semibold text-blue-700 bg-blue-50">Home</a>
+                <a href="#about" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50">About Us</a>
+                <a href="#academics" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50">Academics</a>
+                <a href="#admissions" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50">Admissions</a>
+                <a href="#contact" class="mobile-nav-link px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-slate-50">Contact</a>
+                <div class="pt-3">
+                    <a href="#admissions" class="mobile-nav-link w-full flex justify-center items-center gap-2 bg-blue-700 text-white font-semibold py-3 rounded-xl shadow">
+                        <span>Start Online Application</span>
+                        <i class="fa-solid fa-arrow-right text-xs"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== 1. HOME SECTION ==================== -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-b from-slate-900 via-blue-950 to-navy-900 text-white pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <!-- Subtle Decorative Background Elements -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-blue-400 blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-amber-400 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Hero Left Content -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-amber-300 text-xs sm:text-sm font-medium mb-6">
+                        <i class="fa-solid fa-award"></i>
+                        <span>CBSE Affiliated & Globally Accredited K–12 Institution</span>
+                    </div>
+                    <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight mb-6">
+                        Nurturing Curious Minds, <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 to-amber-500">Shaping Future Leaders.</span>
+                    </h1>
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl mx-auto lg:mx-0 leading-relaxed mb-8">
+                        At Horizon Valley International School, we blend rigorous academic inquiry, STEM innovation, arts, and character building to empower every student for a rapidly evolving world.
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#admissions" class="w-full sm:w-auto px-7 py-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-bold text-base shadow-lg shadow-amber-500/20 transition-all flex items-center justify-center gap-2">
+                            <span>Apply Now</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                        <a href="#academics" class="w-full sm:w-auto px-7 py-4 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 text-white font-semibold text-base backdrop-blur-sm transition-all flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-book-open text-amber-400"></i>
+                            <span>Explore Academics</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Right Visual Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/15 bg-slate-800">
+                        <img 
+                            src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=900&q=80" 
+                            onerror="this.onerror=null;this.src='https://placehold.co/800x600/1E293B/F8FAFC?text=Horizon+Valley+Campus';"
+                            alt="Horizon Valley Students Learning" 
+                            class="w-full h-72 sm:h-96 object-cover"
+                        >
+                        <div class="p-5 bg-navy-900/95 backdrop-blur-md border-t border-white/10 flex items-center justify-between">
+                            <div>
+                                <p class="text-xs text-amber-400 font-semibold uppercase tracking-wider">Campus Life</p>
+                                <p class="text-sm font-medium text-white mt-0.5">25-Acre Green Eco-Smart Campus</p>
+                            </div>
+                            <button onclick="openFeeModal()" class="px-3.5 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-xs font-semibold text-white transition">
+                                Fee Guide
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Quick Stats Strip -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-14 pt-10 border-t border-white/10">
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-5 text-center backdrop-blur-sm">
+                    <div class="text-2xl sm:text-4xl font-display font-extrabold text-amber-400">2,400+</div>
+                    <div class="text-xs sm:text-sm text-slate-300 font-medium mt-1">Enrolled Students</div>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-5 text-center backdrop-blur-sm">
+                    <div class="text-2xl sm:text-4xl font-display font-extrabold text-white">165+</div>
+                    <div class="text-xs sm:text-sm text-slate-300 font-medium mt-1">Dedicated Faculty (1:15 Ratio)</div>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-5 text-center backdrop-blur-sm">
+                    <div class="text-2xl sm:text-4xl font-display font-extrabold text-emerald-400">99.6%</div>
+                    <div class="text-xs sm:text-sm text-slate-300 font-medium mt-1">Board Exam Pass Rate</div>
+                </div>
+                <div class="bg-white/5 border border-white/10 rounded-2xl p-5 text-center backdrop-blur-sm">
+                    <div class="text-2xl sm:text-4xl font-display font-extrabold text-sky-400">25 Acres</div>
+                    <div class="text-xs sm:text-sm text-slate-300 font-medium mt-1">Smart & Green Campus</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== DYNAMIC NOTICE BOARD & UPCOMING EVENTS ==================== -->
+    <section class="py-10 bg-white border-b border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                <div class="flex items-center gap-3">
+                    <span class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center">
+                        <i class="fa-solid fa-bullhorn text-lg"></i>
+                    </span>
+                    <div>
+                        <h2 class="font-display text-xl font-bold text-navy-900">Notice Board & Upcoming Events</h2>
+                        <p class="text-xs text-slate-500">Stay updated with latest circulars, admission dates, and campus activities</p>
+                    </div>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button onclick="filterNotices('all')" id="notice-btn-all" class="notice-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-blue-700 text-white transition">All Updates</button>
+                    <button onclick="filterNotices('admission')" id="notice-btn-admission" class="notice-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Admissions</button>
+                    <button onclick="filterNotices('event')" id="notice-btn-event" class="notice-filter-btn px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600 hover:bg-slate-200 transition">Events</button>
+                </div>
+            </div>
+
+            <!-- Notice Cards Grid -->
+            <div id="notices-container" class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <!-- Populated dynamically via JS for filtering -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 2. ABOUT SECTION ==================== -->
+    <section id="about" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-blue-700 font-bold text-xs uppercase tracking-widest bg-blue-100 px-3 py-1 rounded-full">About Our Institution</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 mt-3">Inspiring Lifelong Learning Since 1998</h2>
+                <p class="text-slate-600 mt-4 text-base leading-relaxed">
+                    Founded with a vision to harmonize academic excellence with holistic personal development, Horizon Valley fosters curiosity, empathy, and resilience.
+                </p>
+            </div>
+
+            <!-- Mission, Vision & Principal's Message -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mb-16">
+                <!-- Mission & Vision Cards -->
+                <div class="lg:col-span-6 flex flex-col gap-6">
+                    <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-200/80 flex-1">
+                        <div class="w-12 h-12 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-compass text-xl"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-navy-900 mb-2">Our Mission</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            To provide a safe, inclusive, and intellectually stimulating environment where students develop critical thinking, ethical leadership, and a passion for continuous discovery through experiential learning.
+                        </p>
+                    </div>
+                    <div class="bg-white p-7 rounded-2xl shadow-sm border border-slate-200/80 flex-1">
+                        <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-eye text-xl"></i>
+                        </div>
+                        <h3 class="font-display text-xl font-bold text-navy-900 mb-2">Our Vision</h3>
+                        <p class="text-slate-600 text-sm leading-relaxed">
+                            To be recognized as a premier center of educational innovation that empowers global citizens capable of solving real-world challenges with creativity, integrity, and compassion.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Principal's Message Card -->
+                <div class="lg:col-span-6 bg-navy-900 text-white p-8 sm:p-10 rounded-2xl shadow-lg flex flex-col justify-between relative overflow-hidden">
+                    <div class="absolute top-6 right-8 text-white/10 text-6xl">
+                        <i class="fa-solid fa-quote-right"></i>
+                    </div>
+                    <div>
+                        <span class="text-amber-400 text-xs font-bold uppercase tracking-widest">From the Principal's Desk</span>
+                        <h3 class="font-display text-2xl font-bold mt-2 mb-4">"Every child carries a unique spark waiting to illuminate the world."</h3>
+                        <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                            Welcome to Horizon Valley International School. Education today goes far beyond textbooks and examinations—it is about cultivating adaptability, scientific temper, and emotional intelligence. Our dedicated educators mentor each learner individually, ensuring they graduate not only with stellar academic credentials, but with strong moral character.
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-6 border-t border-white/15">
+                        <img 
+                            src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=200&q=80" 
+                            onerror="this.onerror=null;this.src='https://placehold.co/100x100/334155/FFFFFF?text=Dr.+A.+Sharma';"
+                            alt="Dr. Ananya Sharma" 
+                            class="w-14 h-14 rounded-full object-cover border-2 border-amber-400"
+                        >
+                        <div>
+                            <h4 class="font-display font-bold text-white text-base">Dr. Ananya Sharma, Ph.D.</h4>
+                            <p class="text-xs text-slate-400">Principal & Academic Director • 22+ Years in Education</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- World-Class Campus Facilities Highlights -->
+            <div>
+                <h3 class="font-display text-2xl font-bold text-navy-900 text-center mb-8">World-Class Campus Facilities</h3>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <!-- Facility 1 -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 rounded-xl bg-sky-100 text-sky-700 flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-chalkboard-user text-xl"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-navy-900 text-lg mb-2">Smart Classrooms</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">Interactive 4K digital boards, ergonomic seating, and climate-controlled collaborative learning spaces.</p>
+                    </div>
+                    <!-- Facility 2 -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-robot text-xl"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-navy-900 text-lg mb-2">Science & Robotics Labs</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">Dedicated Physics, Chemistry, Biology, AI & Atal Tinkering Robotics labs for hands-on experimentation.</p>
+                    </div>
+                    <!-- Facility 3 -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-trophy text-xl"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-navy-900 text-lg mb-2">Sports Complex</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">FIFA-grade football turf, indoor badminton & basketball courts, swimming pool, and athletic tracks.</p>
+                    </div>
+                    <!-- Facility 4 -->
+                    <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center mb-4">
+                            <i class="fa-solid fa-book-bookmark text-xl"></i>
+                        </div>
+                        <h4 class="font-display font-bold text-navy-900 text-lg mb-2">Digital & Print Library</h4>
+                        <p class="text-slate-600 text-sm leading-relaxed">Over 35,000 volumes, international journals, quiet reading zones, and e-library research terminals.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 3. ACADEMICS SECTION ==================== -->
+    <section id="academics" class="py-20 bg-white border-t border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-blue-700 font-bold text-xs uppercase tracking-widest bg-blue-100 px-3 py-1 rounded-full">Academic Pathways</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 mt-3">Structured Curriculum for Every Stage</h2>
+                <p class="text-slate-600 mt-4 text-base">
+                    Aligned with the National Education Policy (NEP) and CBSE framework, tailored to nurture age-appropriate cognitive and creative milestones.
+                </p>
+            </div>
+
+            <!-- Interactive Stage Filter Tabs -->
+            <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10" role="tablist">
+                <button onclick="selectAcademicTab('primary')" id="tab-primary" class="acad-tab px-5 py-3 rounded-xl text-sm font-bold bg-blue-700 text-white shadow-sm transition-all">
+                    Primary School (Grades 1–5)
+                </button>
+                <button onclick="selectAcademicTab('middle')" id="tab-middle" class="acad-tab px-5 py-3 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                    Middle School (Grades 6–8)
+                </button>
+                <button onclick="selectAcademicTab('high')" id="tab-high" class="acad-tab px-5 py-3 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                    High School (Grades 9–10)
+                </button>
+                <button onclick="selectAcademicTab('senior')" id="tab-senior" class="acad-tab px-5 py-3 rounded-xl text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition-all">
+                    Senior Secondary (Grades 11–12)
+                </button>
+            </div>
+
+            <!-- Dynamic Academic Stage Content Panel -->
+            <div id="academic-content-panel" class="bg-slate-50 border border-slate-200 rounded-3xl p-6 sm:p-10 shadow-sm">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 4. ADMISSIONS SECTION ==================== -->
+    <section id="admissions" class="py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-amber-700 font-bold text-xs uppercase tracking-widest bg-amber-100 px-3 py-1 rounded-full">Admissions 2027–28</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 mt-3">Join the Horizon Valley Family</h2>
+                <p class="text-slate-600 mt-4 text-base">
+                    Our transparent, student-friendly admission process is designed to welcome learners from diverse backgrounds.
+                </p>
+            </div>
+
+            <!-- Step-by-Step Admission Process -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 relative">
+                    <span class="w-9 h-9 rounded-full bg-blue-700 text-white font-bold text-sm flex items-center justify-center mb-4">1</span>
+                    <h3 class="font-display font-bold text-navy-900 text-lg mb-2">Online Inquiry</h3>
+                    <p class="text-slate-600 text-sm">Submit the online inquiry form below to register your interest and receive the digital prospectus.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 relative">
+                    <span class="w-9 h-9 rounded-full bg-blue-700 text-white font-bold text-sm flex items-center justify-center mb-4">2</span>
+                    <h3 class="font-display font-bold text-navy-900 text-lg mb-2">Campus Visit & Tour</h3>
+                    <p class="text-slate-600 text-sm">Schedule a guided campus walkthrough with our admissions counselor to explore our facilities.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 relative">
+                    <span class="w-9 h-9 rounded-full bg-blue-700 text-white font-bold text-sm flex items-center justify-center mb-4">3</span>
+                    <h3 class="font-display font-bold text-navy-900 text-lg mb-2">Student Interaction</h3>
+                    <p class="text-slate-600 text-sm">Informal readiness interaction for Primary grades; baseline aptitude assessment for Grades 6–11.</p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 relative">
+                    <span class="w-9 h-9 rounded-full bg-emerald-600 text-white font-bold text-sm flex items-center justify-center mb-4">4</span>
+                    <h3 class="font-display font-bold text-navy-900 text-lg mb-2">Enrollment Confirmation</h3>
+                    <p class="text-slate-600 text-sm">Complete document verification and fee submission within 7 days of offer letter issuance.</p>
+                </div>
+            </div>
+
+            <!-- Two-Column Grid: Eligibility/Dates Table + Online Inquiry Form -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+                <!-- Left Column: Key Dates, Eligibility & Fee Modal Trigger -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                        <div class="p-6 border-b border-slate-100 flex justify-between items-center">
+                            <div>
+                                <h3 class="font-display font-bold text-lg text-navy-900">Key Dates & Age Eligibility</h3>
+                                <p class="text-xs text-slate-500 mt-0.5">Academic Session 2027–28 (As of March 31, 2027)</p>
+                            </div>
+                            <span class="px-2.5 py-1 bg-emerald-50 text-emerald-700 text-xs font-semibold rounded-lg">Open</span>
+                        </div>
+                        <div class="overflow-x-auto">
+                            <table class="w-full text-left border-collapse text-sm">
+                                <thead>
+                                    <tr class="bg-slate-50 text-slate-600 border-b border-slate-200">
+                                        <th class="py-3.5 px-5 font-semibold">Grade Level</th>
+                                        <th class="py-3.5 px-5 font-semibold">Minimum Age</th>
+                                        <th class="py-3.5 px-5 font-semibold">Application Deadline</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-100 text-slate-700">
+                                    <tr>
+                                        <td class="py-3.5 px-5 font-medium">Grade 1 (Primary)</td>
+                                        <td class="py-3.5 px-5">6+ Years</td>
+                                        <td class="py-3.5 px-5">Feb 28, 2027</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-3.5 px-5 font-medium">Grades 2 – 5</td>
+                                        <td class="py-3.5 px-5">7 – 10 Years</td>
+                                        <td class="py-3.5 px-5">Mar 15, 2027</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-3.5 px-5 font-medium">Grades 6 – 9</td>
+                                        <td class="py-3.5 px-5">11 – 14 Years</td>
+                                        <td class="py-3.5 px-5">Mar 25, 2027</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="py-3.5 px-5 font-medium">Grade 11 (Streams)</td>
+                                        <td class="py-3.5 px-5">Grade 10 Pass</td>
+                                        <td class="py-3.5 px-5">Apr 15, 2027</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- Fee Structure Summary Card -->
+                    <div class="bg-gradient-to-br from-blue-900 to-navy-900 text-white p-7 rounded-2xl shadow-md">
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Transparent Fee Policy</span>
+                                <h3 class="font-display text-xl font-bold mt-1">Annual Fee Structure Summary</h3>
+                                <p class="text-slate-300 text-sm mt-2 leading-relaxed">
+                                    View detailed quarterly tuition fees, transport slabs, and merit-based scholarship opportunities for 2027–28.
+                                </p>
+                            </div>
+                            <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-file-invoice-dollar text-amber-400 text-xl"></i>
+                            </div>
+                        </div>
+                        <div class="mt-6 flex flex-wrap gap-3">
+                            <button onclick="openFeeModal()" class="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-navy-900 font-bold text-sm transition flex items-center gap-2">
+                                <i class="fa-solid fa-eye"></i>
+                                <span>View Fee Structure</span>
+                            </button>
+                            <button onclick="downloadFeeSummary()" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm transition flex items-center gap-2">
+                                <i class="fa-solid fa-download"></i>
+                                <span>Download Summary (.txt)</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Working Interactive Online Admission Inquiry Form -->
+                <div class="lg:col-span-6 bg-white p-7 sm:p-9 rounded-2xl border border-slate-200 shadow-sm">
+                    <h3 class="font-display text-2xl font-bold text-navy-900">Online Admission Inquiry</h3>
+                    <p class="text-slate-500 text-sm mt-1 mb-6">Fill out the details below and our admissions team will contact you within 24 hours.</p>
+
+                    <!-- Confirmation Feedback Banner (Hidden by default) -->
+                    <div id="admission-success-box" class="hidden mb-6 p-5 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-emerald-600 text-xl mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-base">Application Inquiry Received!</h4>
+                                <p id="admission-success-msg" class="text-sm text-emerald-800 mt-1"></p>
+                                <button type="button" onclick="resetAdmissionForm()" class="mt-3 text-xs font-bold text-emerald-700 underline hover:text-emerald-900">Submit another inquiry</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="admission-form" novalidate class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="studentName" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Student Full Name *</label>
+                                <input type="text" id="studentName" name="studentName" placeholder="e.g. Aarav Kulkarni" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                                <p id="err-studentName" class="hidden text-xs text-red-600 mt-1">Please enter the student's full name.</p>
+                            </div>
+                            <div>
+                                <label for="gradeApplying" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Grade Applying For *</label>
+                                <select id="gradeApplying" name="gradeApplying" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                                    <option value="">Select Grade...</option>
+                                    <option value="Grade 1">Grade 1 (Primary)</option>
+                                    <option value="Grade 2">Grade 2 (Primary)</option>
+                                    <option value="Grade 3">Grade 3 (Primary)</option>
+                                    <option value="Grade 4">Grade 4 (Primary)</option>
+                                    <option value="Grade 5">Grade 5 (Primary)</option>
+                                    <option value="Grade 6">Grade 6 (Middle)</option>
+                                    <option value="Grade 7">Grade 7 (Middle)</option>
+                                    <option value="Grade 8">Grade 8 (Middle)</option>
+                                    <option value="Grade 9">Grade 9 (High School)</option>
+                                    <option value="Grade 11 - Science">Grade 11 - Science Stream</option>
+                                    <option value="Grade 11 - Commerce">Grade 11 - Commerce Stream</option>
+                                    <option value="Grade 11 - Humanities">Grade 11 - Humanities Stream</option>
+                                </select>
+                                <p id="err-gradeApplying" class="hidden text-xs text-red-600 mt-1">Please select a grade level.</p>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="parentName" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Parent / Guardian Name *</label>
+                                <input type="text" id="parentName" name="parentName" placeholder="e.g. Rajesh Kulkarni" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                                <p id="err-parentName" class="hidden text-xs text-red-600 mt-1">Please enter parent/guardian name.</p>
+                            </div>
+                            <div>
+                                <label for="parentPhone" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Mobile Number *</label>
+                                <input type="tel" id="parentPhone" name="parentPhone" placeholder="e.g. +91 9876543210" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                                <p id="err-parentPhone" class="hidden text-xs text-red-600 mt-1">Please enter a valid 10-digit phone number.</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="parentEmail" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Email Address *</label>
+                            <input type="email" id="parentEmail" name="parentEmail" placeholder="parent@example.com" required class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent">
+                            <p id="err-parentEmail" class="hidden text-xs text-red-600 mt-1">Please enter a valid email address.</p>
+                        </div>
+
+                        <div>
+                            <label for="admissionNotes" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Additional Questions / Transport Requirement</label>
+                            <textarea id="admissionNotes" name="admissionNotes" rows="3" placeholder="Mention previous school, transport route, or preferred date for a campus visit..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-transparent"></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-3.5 px-6 rounded-xl bg-blue-700 hover:bg-blue-800 text-white font-bold text-sm shadow-md hover:shadow-lg transition-all flex items-center justify-center gap-2">
+                            <span>Submit Admission Inquiry</span>
+                            <i class="fa-solid fa-paper-plane text-xs"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== 5. CONTACT SECTION ==================== -->
+    <section id="contact" class="py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-blue-700 font-bold text-xs uppercase tracking-widest bg-blue-100 px-3 py-1 rounded-full">Get In Touch</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-navy-900 mt-3">Contact & Campus Location</h2>
+                <p class="text-slate-600 mt-4 text-base">
+                    Have questions about academics, transportation, or admissions? Reach out to our administrative desk.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                <!-- Contact Details & Interactive Campus Map Card -->
+                <div class="lg:col-span-5 space-y-6">
+                    <div class="bg-slate-50 p-7 rounded-2xl border border-slate-200 space-y-5">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-navy-900 text-base">Campus Address</h4>
+                                <p class="text-slate-600 text-sm mt-1">Horizon Valley Knowledge Park, NH-65 Bypass Road, Bidar, Karnataka 585401</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-phone-volume"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-navy-900 text-base">Phone Numbers</h4>
+                                <p class="text-slate-600 text-sm mt-1">Admissions Desk: +91 (8482) 245-890<br>Administrative Office: +91 (8482) 245-891</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center shrink-0 mt-0.5">
+                                <i class="fa-solid fa-envelope-open-text"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-display font-bold text-navy-900 text-base">Email & Office Hours</h4>
+                                <p class="text-slate-600 text-sm mt-1">info@horizonvalley.edu.in<br>Mon – Sat: 8:30 AM – 4:30 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Clean Map / Campus Location Visual Card -->
+                    <div class="rounded-2xl overflow-hidden border border-slate-200 bg-slate-100 shadow-sm">
+                        <div class="relative h-52 bg-gradient-to-br from-slate-200 via-blue-50 to-emerald-50 flex flex-col items-center justify-center p-6 text-center">
+                            <!-- Stylistic Map Grid Pattern -->
+                            <div class="w-12 h-12 rounded-full bg-blue-700 text-white flex items-center justify-center shadow-lg mb-3 animate-bounce">
+                                <i class="fa-solid fa-school text-lg"></i>
+                            </div>
+                            <h4 class="font-display font-bold text-navy-900 text-base">Horizon Valley Main Campus</h4>
+                            <p class="text-xs text-slate-600 mt-1 max-w-xs">Located 10 mins from City Center • GPS: 17.9104° N, 77.5199° E</p>
+                            <button onclick="copyCampusAddress()" id="copy-addr-btn" class="mt-3 px-4 py-1.5 rounded-lg bg-white border border-slate-300 hover:bg-slate-50 text-xs font-semibold text-slate-700 shadow-sm transition flex items-center gap-1.5">
+                                <i class="fa-regular fa-copy"></i>
+                                <span>Copy Campus Address</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive Contact Message Form -->
+                <div class="lg:col-span-7 bg-slate-50 p-7 sm:p-9 rounded-2xl border border-slate-200">
+                    <h3 class="font-display text-2xl font-bold text-navy-900">Send Us a Message</h3>
+                    <p class="text-slate-500 text-sm mt-1 mb-6">We welcome feedback, general queries, and partnership inquiries.</p>
+
+                    <!-- Contact Confirmation Banner -->
+                    <div id="contact-success-box" class="hidden mb-6 p-5 rounded-xl bg-blue-50 border border-blue-200 text-blue-900">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-circle-check text-blue-600 text-xl mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-base">Message Sent Successfully!</h4>
+                                <p id="contact-success-msg" class="text-sm text-blue-800 mt-1"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form id="contact-form" novalidate class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="contactName" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Your Name *</label>
+                                <input type="text" id="contactName" required placeholder="Full Name" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+                                <p id="err-contactName" class="hidden text-xs text-red-600 mt-1">Name is required.</p>
+                            </div>
+                            <div>
+                                <label for="contactEmail" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Your Email *</label>
+                                <input type="email" id="contactEmail" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+                                <p id="err-contactEmail" class="hidden text-xs text-red-600 mt-1">Valid email is required.</p>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="contactSubject" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Subject *</label>
+                            <select id="contactSubject" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600">
+                                <option value="General Inquiry">General Inquiry</option>
+                                <option value="Academic Curriculum">Academic Curriculum</option>
+                                <option value="Transport & Campus Facilities">Transport & Campus Facilities</option>
+                                <option value="Careers at Horizon Valley">Careers at Horizon Valley</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label for="contactMessage" class="block text-xs font-semibold text-slate-700 uppercase tracking-wider mb-1.5">Message *</label>
+                            <textarea id="contactMessage" rows="4" required placeholder="How can we assist you?" class="w-full px-4 py-3 rounded-xl bg-white border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-blue-600"></textarea>
+                            <p id="err-contactMessage" class="hidden text-xs text-red-600 mt-1">Please enter your message.</p>
+                        </div>
+
+                        <button type="submit" class="px-7 py-3.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-bold text-sm shadow transition flex items-center gap-2">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane text-xs"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COMPREHENSIVE FOOTER ==================== -->
+    <footer class="bg-navy-900 text-slate-300 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-slate-800">
+                <!-- Col 1: School Identity -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-blue-700 flex items-center justify-center text-white">
+                            <i class="fa-solid fa-graduation-cap text-lg text-amber-400"></i>
+                        </div>
+                        <div>
+                            <span class="font-display font-extrabold text-lg text-white block leading-none">HORIZON VALLEY</span>
+                            <span class="text-[10px] font-semibold tracking-widest text-amber-400 uppercase block mt-1">International School</span>
+                        </div>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-5">
+                        Empowering young minds through holistic education, scientific inquiry, and strong ethical values since 1998.
+                    </p>
+                    <div class="flex items-center gap-3">
+                        <a href="#home" aria-label="Facebook" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-blue-600 text-white flex items-center justify-center transition"><i class="fa-brands fa-facebook-f text-sm"></i></a>
+                        <a href="#home" aria-label="Instagram" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-pink-600 text-white flex items-center justify-center transition"><i class="fa-brands fa-instagram text-sm"></i></a>
+                        <a href="#home" aria-label="YouTube" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-red-600 text-white flex items-center justify-center transition"><i class="fa-brands fa-youtube text-sm"></i></a>
+                        <a href="#home" aria-label="LinkedIn" class="w-9 h-9 rounded-lg bg-slate-800 hover:bg-sky-600 text-white flex items-center justify-center transition"><i class="fa-brands fa-linkedin-in text-sm"></i></a>
+                    </div>
+                </div>
+
+                <!-- Col 2: Quick Navigation -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#home" class="hover:text-amber-400 transition">Home & Notices</a></li>
+                        <li><a href="#about" class="hover:text-amber-400 transition">About & Principal's Message</a></li>
+                        <li><a href="#academics" class="hover:text-amber-400 transition">Academic Curriculum</a></li>
+                        <li><a href="#admissions" class="hover:text-amber-400 transition">Admissions 2027–28</a></li>
+                        <li><a href="#contact" class="hover:text-amber-400 transition">Contact & Directions</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Academic Programs -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">Academic Wings</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li><a href="#academics" onclick="selectAcademicTab('primary')" class="hover:text-amber-400 transition">Primary Wing (Grades 1–5)</a></li>
+                        <li><a href="#academics" onclick="selectAcademicTab('middle')" class="hover:text-amber-400 transition">Middle Wing (Grades 6–8)</a></li>
+                        <li><a href="#academics" onclick="selectAcademicTab('high')" class="hover:text-amber-400 transition">High School (Grades 9–10)</a></li>
+                        <li><a href="#academics" onclick="selectAcademicTab('senior')" class="hover:text-amber-400 transition">Senior Secondary (Grades 11–12)</a></li>
+                        <li><button onclick="openFeeModal()" class="hover:text-amber-400 transition text-left">Fee Structure & Scholarships</button></li>
+                    </ul>
+                </div>
+
+                <!-- Col 4: Accreditations & Timing -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-base mb-4">School Hours & Affiliation</h4>
+                    <p class="text-sm text-slate-400 mb-3">
+                        <strong class="text-slate-200">Affiliation No:</strong> 830942 (CBSE New Delhi)<br>
+                        <strong class="text-slate-200">School Code:</strong> 45812
+                    </p>
+                    <p class="text-sm text-slate-400">
+                        <strong class="text-slate-200">School Timings:</strong><br>
+                        Mon – Fri: 8:15 AM – 3:00 PM<br>
+                        Saturday: 8:30 AM – 12:30 PM (Activity Day)
+                    </p>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500 gap-4">
+                <p>&copy; 2026 Horizon Valley International School. All Rights Reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#home" class="hover:text-slate-300 transition">Privacy Policy</a>
+                    <a href="#home" class="hover:text-slate-300 transition">Child Safety Policy</a>
+                    <a href="#home" class="hover:text-slate-300 transition">Mandatory Public Disclosure</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FEE STRUCTURE INTERACTIVE MODAL ==================== -->
+    <div id="fee-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/70 backdrop-blur-sm p-4">
+        <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border border-slate-200 animate-fade-in">
+            <div class="bg-navy-900 text-white px-6 py-5 flex justify-between items-center">
+                <div>
+                    <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Academic Year 2027–28</span>
+                    <h3 class="font-display text-xl font-bold mt-0.5">Fee Structure Summary</h3>
+                </div>
+                <button onclick="closeFeeModal()" aria-label="Close Modal" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="p-6 max-h-[75vh] overflow-y-auto">
+                <p class="text-sm text-slate-600 mb-4">
+                    Fees are payable in four quarterly installments. Includes smart classroom access, library, sports facilities, and laboratory consumables.
+                </p>
+                <div class="overflow-x-auto border border-slate-200 rounded-xl mb-5">
+                    <table class="w-full text-left text-sm border-collapse">
+                        <thead>
+                            <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
+                                <th class="py-3 px-4 font-bold">Academic Wing</th>
+                                <th class="py-3 px-4 font-bold">One-Time Admission</th>
+                                <th class="py-3 px-4 font-bold">Quarterly Tuition</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-slate-700">
+                            <tr>
+                                <td class="py-3 px-4 font-medium">Primary (Grades 1–5)</td>
+                                <td class="py-3 px-4">₹ 15,000</td>
+                                <td class="py-3 px-4 font-semibold text-blue-700">₹ 14,500 / qtr</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 font-medium">Middle (Grades 6–8)</td>
+                                <td class="py-3 px-4">₹ 18,000</td>
+                                <td class="py-3 px-4 font-semibold text-blue-700">₹ 16,800 / qtr</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 font-medium">High School (Grades 9–10)</td>
+                                <td class="py-3 px-4">₹ 20,000</td>
+                                <td class="py-3 px-4 font-semibold text-blue-700">₹ 18,500 / qtr</td>
+                            </tr>
+                            <tr>
+                                <td class="py-3 px-4 font-medium">Senior Secondary (11–12)</td>
+                                <td class="py-3 px-4">₹ 22,000</td>
+                                <td class="py-3 px-4 font-semibold text-blue-700">₹ 21,000 / qtr</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="bg-amber-50 border border-amber-200 rounded-xl p-4 text-xs text-amber-900 space-y-1">
+                    <p><strong>Merit Scholarships:</strong> Up to 50% tuition fee waiver for students scoring 95%+ in Grade 10 Board Exams.</p>
+                    <p><strong>Sibling Concession:</strong> 15% discount on tuition fee for the younger sibling.</p>
+                </div>
+            </div>
+            <div class="bg-slate-50 px-6 py-4 border-t border-slate-200 flex flex-col sm:flex-row justify-end gap-3">
+                <button onclick="downloadFeeSummary()" class="px-4 py-2.5 rounded-xl border border-slate-300 hover:bg-slate-100 text-slate-700 text-sm font-semibold transition">
+                    <i class="fa-solid fa-download mr-1.5"></i> Download Copy
+                </button>
+                <a href="#admissions" onclick="closeFeeModal()" class="px-5 py-2.5 rounded-xl bg-blue-700 hover:bg-blue-800 text-white text-sm font-bold text-center transition">
+                    Proceed to Admission Inquiry
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+    <script>
+        // 1. NOTICE BOARD DATA & FILTERING
+        const noticesData = [
+            {
+                id: 1,
+                category: 'admission',
+                badge: 'Admissions',
+                badgeColor: 'bg-amber-100 text-amber-800',
+                date: 'Dec 18, 2026',
+                title: 'Open House & Campus Tour for 2027–28 Applicants',
+                desc: 'Parents are invited to visit our STEM labs, library, and interact with faculty from 10:00 AM to 1:00 PM.'
+            },
+            {
+                id: 2,
+                category: 'event',
+                badge: 'Campus Event',
+                badgeColor: 'bg-blue-100 text-blue-800',
+                date: 'Jan 12, 2027',
+                title: 'Annual Science, Robotics & Innovation Expo',
+                desc: 'Over 120 student-led working prototypes in AI, sustainable energy, and robotics on display.'
+            },
+            {
+                id: 3,
+                category: 'admission',
+                badge: 'Scholarship',
+                badgeColor: 'bg-emerald-100 text-emerald-800',
+                date: 'Jan 25, 2027',
+                title: 'Horizon Merit Scholarship Aptitude Test (Grades 6–11)',
+                desc: 'Register online before Jan 20 to qualify for up to 50% academic tuition scholarships.'
+            }
+        ];
+
+        function renderNotices(filter = 'all') {
+            const container = document.getElementById('notices-container');
+            const filtered = filter === 'all' 
+                ? noticesData 
+                : noticesData.filter(item => item.category === filter);
+
+            container.innerHTML = filtered.map(notice => `
+                <article class="bg-slate-50 hover:bg-white p-5 rounded-2xl border border-slate-200/90 hover:shadow-md transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold ${notice.badgeColor}">${notice.badge}</span>
+                            <span class="text-xs text-slate-500 font-medium"><i class="fa-regular fa-calendar mr-1"></i>${notice.date}</span>
+                        </div>
+                        <h3 class="font-display font-bold text-navy-900 text-base leading-snug mb-2">${notice.title}</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">${notice.desc}</p>
+                    </div>
+                    <a href="#admissions" class="mt-4 inline-flex items-center text-xs font-bold text-blue-700 hover:text-blue-900">
+                        <span>Learn More</span>
+                        <i class="fa-solid fa-chevron-right text-[10px] ml-1"></i>
+                    </a>
+                </article>
+            `).join('');
+        }
+
+        function filterNotices(category) {
+            // Update active button styling
+            document.querySelectorAll('.notice-filter-btn').forEach(btn => {
+                btn.classList.remove('bg-blue-700', 'text-white');
+                btn.classList.add('bg-slate-100', 'text-slate-600');
+            });
+            const activeBtn = document.getElementById(`notice-btn-${category}`);
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-slate-100', 'text-slate-600');
+                activeBtn.classList.add('bg-blue-700', 'text-white');
+            }
+            renderNotices(category);
+        }
+
+        // 2. ACADEMICS INTERACTIVE TABS DATA
+        const academicStages = {
+            primary: {
+                title: 'Primary School Wing (Grades 1 – 5)',
+                subtitle: 'Foundational Literacy, Numeracy & Experiential Discovery',
+                description: 'Our Primary Wing transitions young learners into structured inquiry through activity-based learning, storytelling, foundational coding, and creative arts—ensuring zero rote memorization.',
+                subjects: ['English & Hindi/Kannada', 'Hands-on Mathematics', 'Environmental Studies (EVS)', 'Junior Robotics & Logic', 'Visual Arts, Music & P.E.'],
+                highlights: [
+                    { icon: 'fa-puzzle-piece', label: 'Play-to-Concept Pedagogy' },
+                    { icon: 'fa-book-open-reader', label: 'Dedicated Reading & Phonics Lab' },
+                    { icon: 'fa-user-check', label: '2 Teachers per Class (Grades 1–2)' }
+                ]
+            },
+            middle: {
+                title: 'Middle School Wing (Grades 6 – 8)',
+                subtitle: 'Analytical Thinking, STEM Exploration & Communication',
+                description: 'Middle school introduces specialized subject disciplines, laboratory experimentation, multilingual proficiency, and collaborative project-based assessments.',
+                subjects: ['Mathematics & Quantitative Reasoning', 'Integrated Sciences (Physics, Chem, Bio)', 'Social Sciences & Global History', 'Artificial Intelligence & Python Coding', 'Three-Language Formula'],
+                highlights: [
+                    { icon: 'fa-flask', label: 'Weekly Hands-On Lab Practicals' },
+                    { icon: 'fa-code', label: 'Atal Tinkering & Robotics Club' },
+                    { icon: 'fa-microphone-lines', label: 'Model UN & Public Speaking' }
+                ]
+            },
+            high: {
+                title: 'High School Wing (Grades 9 – 10)',
+                subtitle: 'CBSE Board Readiness, Career Guidance & Deep Mastery',
+                description: 'Focused academic mentoring combined with conceptual clarity, Olympiad preparation, and personalized career counseling to help students excel in CBSE Board Examinations.',
+                subjects: ['Mathematics (Standard / Basic)', 'Science & Lab Practicals', 'Social Science & Economics', 'English Language & Literature', 'Information Technology (AI)'],
+                highlights: [
+                    { icon: 'fa-chart-line', label: 'Continuous Diagnostic Assessments' },
+                    { icon: 'fa-compass', label: 'Psychometric Career Counseling' },
+                    { icon: 'fa-medal', label: 'NTSE & National Olympiad Mentoring' }
+                ]
+            },
+            senior: {
+                title: 'Senior Secondary Wing (Grades 11 – 12)',
+                subtitle: 'Specialized Streams for University & Competitive Excellence',
+                description: 'Rigorous pre-university preparation across three distinct streams with integrated guidance for JEE, NEET, CUET, CA Foundation, and CLAT.',
+                subjects: [
+                    'Science Stream: Physics, Chemistry, Mathematics / Biology, Computer Science',
+                    'Commerce Stream: Accountancy, Business Studies, Economics, Applied Maths',
+                    'Humanities Stream: History, Political Science, Psychology, Sociology, Economics'
+                ],
+                highlights: [
+                    { icon: 'fa-university', label: 'University Placement Cell' },
+                    { icon: 'fa-microscope', label: 'Advanced Research & Lab Projects' },
+                    { icon: 'fa-users-gear', label: 'Leadership & Student Council Roles' }
+                ]
+            }
+        };
+
+        function selectAcademicTab(stageKey) {
+            const stage = academicStages[stageKey];
+            if (!stage) return;
+
+            // Update Tab Button Styles
+            document.querySelectorAll('.acad-tab').forEach(tab => {
+                tab.classList.remove('bg-blue-700', 'text-white', 'font-bold', 'shadow-sm');
+                tab.classList.add('bg-slate-100', 'text-slate-700', 'font-semibold');
+            });
+            const activeTab = document.getElementById(`tab-${stageKey}`);
+            if (activeTab) {
+                activeTab.classList.remove('bg-slate-100', 'text-slate-700', 'font-semibold');
+                activeTab.classList.add('bg-blue-700', 'text-white', 'font-bold', 'shadow-sm');
+            }
+
+            // Render Content Panel
+            const panel = document.getElementById('academic-content-panel');
+            panel.innerHTML = `
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-7">
+                        <span class="text-xs font-bold uppercase tracking-wider text-blue-700">${stage.subtitle}</span>
+                        <h3 class="font-display text-2xl sm:text-3xl font-extrabold text-navy-900 mt-1 mb-4">${stage.title}</h3>
+                        <p class="text-slate-600 text-sm sm:text-base leading-relaxed mb-6">${stage.description}</p>
+                        
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                            ${stage.highlights.map(item => `
+                                <div class="bg-white p-3.5 rounded-xl border border-slate-200/80 flex items-center gap-3">
+                                    <div class="w-9 h-9 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+                                        <i class="fa-solid ${item.icon}"></i>
+                                    </div>
+                                    <span class="text-xs font-semibold text-navy-900 leading-tight">${item.label}</span>
+                                </div>
+                            `).join('')}
+                        </div>
+                    </div>
+                    <div class="lg:col-span-5 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm">
+                        <h4 class="font-display font-bold text-navy-900 text-base mb-4 flex items-center gap-2">
+                            <i class="fa-solid fa-layer-group text-amber-500"></i>
+                            <span>Core Curriculum & Subjects</span>
+                        </h4>
+                        <ul class="space-y-2.5">
+                            ${stage.subjects.map(subj => `
+                                <li class="flex items-start gap-2.5 text-sm text-slate-700">
+                                    <i class="fa-solid fa-circle-check text-emerald-500 mt-1 text-xs"></i>
+                                    <span>${subj}</span>
+                                </li>
+                            `).join('')}
+                        </ul>
+                        <div class="mt-6 pt-4 border-t border-slate-100">
+                            <a href="#admissions" class="text-xs font-bold text-blue-700 hover:text-blue-900 inline-flex items-center gap-1.5">
+                                <span>Inquire for ${stage.title.split('(')[0].trim()}</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // 3. MOBILE MENU TOGGLE
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.contains('hidden');
+            if (isHidden) {
+                mobileMenu.classList.remove('hidden');
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            } else {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            }
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // 4. SCROLLSPY (ACTIVE NAV HIGHLIGHTING ON SCROLL)
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        window.addEventListener('scroll', () => {
+            let currentId = 'home';
+            const scrollY = window.scrollY + 140;
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+                    currentId = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-blue-700', 'bg-blue-50', 'font-semibold');
+                link.classList.add('text-slate-600', 'font-medium');
+                if (link.getAttribute('data-nav') === currentId) {
+                    link.classList.remove('text-slate-600', 'font-medium');
+                    link.classList.add('text-blue-700', 'bg-blue-50', 'font-semibold');
+                }
+            });
+        });
+
+        // 5. FEE STRUCTURE MODAL & DOWNLOAD
+        const feeModal = document.getElementById('fee-modal');
+
+        function openFeeModal() {
+            feeModal.classList.remove('hidden');
+            feeModal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeFeeModal() {
+            feeModal.classList.add('hidden');
+            feeModal.classList.remove('flex');
+            document.body.style.overflow = '';
+        }
+
+        feeModal.addEventListener('click', (e) => {
+            if (e.target === feeModal) closeFeeModal();
+        });
+
+        function downloadFeeSummary() {
+            const content = [
+                "HORIZON VALLEY INTERNATIONAL SCHOOL",
+                "FEE STRUCTURE SUMMARY (ACADEMIC SESSION 2027-28)",
+                "===================================================",
+                "1. Primary Wing (Grades 1-5): Admission Fee Rs. 15,000 | Tuition: Rs. 14,500 / Quarter",
+                "2. Middle Wing (Grades 6-8): Admission Fee Rs. 18,000 | Tuition: Rs. 16,800 / Quarter",
+                "3. High School (Grades 9-10): Admission Fee Rs. 20,000 | Tuition: Rs. 18,500 / Quarter",
+                "4. Senior Secondary (Grades 11-12): Admission Fee Rs. 22,000 | Tuition: Rs. 21,000 / Quarter",
+                "",
+                "Scholarships: Up to 50% tuition fee waiver for 95%+ scorers in Grade 10.",
+                "Contact Admissions: +91 (8482) 245-890 | admissions@horizonvalley.edu.in"
+            ].join("\n");
+
+            const blob = new Blob([content], { type: "text/plain;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "Horizon_Valley_Fee_Structure_2027_28.txt";
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        // 6. ADMISSION INQUIRY FORM VALIDATION & INSTANT FEEDBACK
+        const admissionForm = document.getElementById('admission-form');
+        const admissionSuccessBox = document.getElementById('admission-success-box');
+        const admissionSuccessMsg = document.getElementById('admission-success-msg');
+
+        admissionForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            let isValid = true;
+
+            const studentName = document.getElementById('studentName').value.trim();
+            const gradeApplying = document.getElementById('gradeApplying').value;
+            const parentName = document.getElementById('parentName').value.trim();
+            const parentPhone = document.getElementById('parentPhone').value.trim();
+            const parentEmail = document.getElementById('parentEmail').value.trim();
+
+            // Helper to toggle error messages
+            const setError = (id, show) => {
+                const el = document.getElementById(`err-${id}`);
+                if (show) {
+                    el.classList.remove('hidden');
+                    isValid = false;
+                } else {
+                    el.classList.add('hidden');
+                }
+            };
+
+            setError('studentName', studentName.length < 2);
+            setError('gradeApplying', gradeApplying === '');
+            setError('parentName', parentName.length < 2);
+            setError('parentPhone', !/^[0-9+\-\s]{10,15}$/.test(parentPhone));
+            setError('parentEmail', !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(parentEmail));
+
+            if (isValid) {
+                const refNumber = 'HVIS-' + Math.floor(100000 + Math.random() * 900000);
+                admissionSuccessMsg.textContent = `Thank you, ${parentName}. Your inquiry for ${studentName} (${gradeApplying}) has been logged under Reference ID #${refNumber}. A confirmation email has been sent to ${parentEmail}.`;
+                admissionForm.classList.add('hidden');
+                admissionSuccessBox.classList.remove('hidden');
+            }
+        });
+
+        function resetAdmissionForm() {
+            admissionForm.reset();
+            admissionForm.classList.remove('hidden');
+            admissionSuccessBox.classList.add('hidden');
+        }
+
+        // 7. CONTACT FORM VALIDATION & INSTANT FEEDBACK
+        const contactForm = document.getElementById('contact-form');
+        const contactSuccessBox = document.getElementById('contact-success-box');
+        const contactSuccessMsg = document.getElementById('contact-success-msg');
+
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            let isValid = true;
+
+            const name = document.getElementById('contactName').value.trim();
+            const email = document.getElementById('contactEmail').value.trim();
+            const subject = document.getElementById('contactSubject').value;
+            const message = document.getElementById('contactMessage').value.trim();
+
+            const setContactErr = (id, show) => {
+                const el = document.getElementById(`err-${id}`);
+                if (show) {
+                    el.classList.remove('hidden');
+                    isValid = false;
+                } else {
+                    el.classList.add('hidden');
+                }
+            };
+
+            setContactErr('contactName', name.length < 2);
+            setContactErr('contactEmail', !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email));
+            setContactErr('contactMessage', message.length < 5);
+
+            if (isValid) {
+                contactSuccessMsg.textContent = `Thank you, ${name}! Your message regarding "${subject}" has been routed to our administration desk. We will reply to ${email} shortly.`;
+                contactSuccessBox.classList.remove('hidden');
+                contactForm.reset();
+            }
+        });
+
+        // 8. COPY ADDRESS CLIPBOARD UTILITY
+        function copyCampusAddress() {
+            const addr = "Horizon Valley International School, Horizon Valley Knowledge Park, NH-65 Bypass Road, Bidar, Karnataka 585401";
+            const tempInput = document.createElement("textarea");
+            tempInput.value = addr;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand("copy");
+            document.body.removeChild(tempInput);
+
+            const btn = document.getElementById('copy-addr-btn');
+            btn.innerHTML = '<i class="fa-solid fa-check text-emerald-600"></i><span>Address Copied!</span>';
+            setTimeout(() => {
+                btn.innerHTML = '<i class="fa-regular fa-copy"></i><span>Copy Campus Address</span>';
+            }, 2500);
+        }
+
+        // Initialize Default Dynamic Content on Load
+        window.addEventListener('DOMContentLoaded', () => {
+            renderNotices('all');
+            selectAcademicTab('primary');
+        });
+    </script>
+</body>
+</html>
